@@ -5,3 +5,4 @@
 - 2024-03-08: add frontend skeleton
 - 2024-03-11: fix royalty calculation
 - 2024-03-19: fix royalty calculation
+- 2024-03-19: fix nonce handling in mint
