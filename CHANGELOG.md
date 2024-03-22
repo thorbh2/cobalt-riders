@@ -7,3 +7,4 @@
 - 2024-03-19: fix royalty calculation
 - 2024-03-19: fix nonce handling in mint
 - 2024-03-19: reduce contract size
+- 2024-03-22: update contract compiler
