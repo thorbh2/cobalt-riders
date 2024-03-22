@@ -9,3 +9,4 @@
 - 2024-03-19: reduce contract size
 - 2024-03-22: update contract compiler
 - 2024-03-22: fix royalty calculation
+- 2024-03-22: update contract compiler
