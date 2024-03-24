@@ -11,3 +11,4 @@
 - 2024-03-22: fix royalty calculation
 - 2024-03-22: update contract compiler
 - 2024-03-24: fix mint logic edge case
+- 2024-03-24: fix mint logic edge case
